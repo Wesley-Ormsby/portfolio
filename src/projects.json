@@ -14,7 +14,7 @@
     "tags": ["TypeScript"]
   },
   {
-    "key": "Wizard-Wizard",
+    "key": "wizard-wizard",
     "name": "Wizard Wizard",
     "description": "A bid calculator for the trick-taking game WIZARD. Run a million simulated rounds with your hand to determine your best bid!",
     "url": "https://wizard-wizard.vercel.app/",
