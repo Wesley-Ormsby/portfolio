@@ -1,0 +1,281 @@
+:root {
+  --surface-1: #191b1b;
+  --surface-2: #202a2a;
+  --color-1: #dddddd;
+  --color-2: #8c8c8c;
+
+  --color-1-inverse: black;
+  --color-2-inverse: #3f3f3f;
+  --accent: rgb(198, 198, 253);
+}
+
+body,
+html {
+  margin: 0px;
+  padding: 0px;
+  background-color: #191b1b;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Source Sans 3", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.hero {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  padding-bottom: 10px;
+  background-color: var(--accent);
+}
+
+.horizontal-layout {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  height: 100%;
+}
+
+.hero-content {
+  max-width: 600px;
+  height: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+h1 {
+  font-size: 5rem;
+  font-family: "Passion One", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  margin: 0px;
+  color: var(--color-1-inverse);
+}
+
+.about-me {
+  font-size: 1.3rem;
+  line-height: 1.4;
+  color: var(--color-2-inverse);
+}
+
+.contact-container {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.contact-container a {
+  text-decoration: none;
+}
+.contact-container svg {
+  color: var(--accent);
+}
+
+.contact-container a svg {
+  height: 24px;
+  width: 24px;
+}
+
+.scroll-down {
+  text-decoration: none;
+  color: var(--surface-1);
+  transition: 0.3s transform;
+  margin: auto;
+  font-size: 1.1rem;
+  display: flex;
+  flex-direction: column;
+}
+.scroll-down:hover {
+  text-decoration: underline;
+}
+.scroll-animation {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+}
+.scroll-animation span {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-bottom: 2px solid var(--surface-1);
+  border-right: 2px solid var(--surface-1);
+  transform: rotate(45deg);
+  opacity: 0;
+  animation: cascade 5s infinite;
+}
+.scroll-animation span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.scroll-animation span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+@keyframes cascade {
+  0% {
+    opacity: 0;
+    transform: rotate(45deg) translate(-3px, -3px);
+  }
+  15% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 0;
+    transform: rotate(45deg) translate(3px, 3px);
+  }
+}
+
+.hero-project {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.project-card {
+  border-radius: 10px;
+  width: 500px;
+  overflow: hidden;
+  background-color: var(--surface-2);
+  border: 0.5px solid var(--surface-2);
+  transition: transform 0.3s;
+  cursor: pointer;
+  height: stretch;
+  display: block;
+  text-decoration: none;
+  box-shadow:
+    rgba(0, 0, 0, 0.07) 0px 1px 2px,
+    rgba(0, 0, 0, 0.07) 0px 2px 4px,
+    rgba(0, 0, 0, 0.07) 0px 4px 8px,
+    rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px,
+    rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+}
+
+.project-card:hover h3 {
+  text-decoration: underline;
+}
+
+.hero-project .project-card {
+  background-color: var(--surface-1);
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.hero-project .tags span {
+  background-color: var(--surface-2);
+  color: var(--color-1);
+}
+
+.project-card img {
+  object-fit: cover;
+  object-position: top;
+  max-height: 250px;
+  width: 100%;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+h2,
+h3 {
+  color: var(--color-1);
+}
+
+h3 {
+  font-size: 1.5rem;
+  margin: 0px;
+}
+.card-content p {
+  color: var(--color-2);
+  margin-top: 6px;
+  margin-bottom: 14px;
+}
+
+.tags span,
+.tag {
+  border-radius: 20px;
+  padding: 5px 20px;
+  background-color: var(--surface-1);
+  color: var(--color-1);
+}
+
+.tags {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+h2 {
+  scroll-margin-top: 40px;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  font-size: 3rem;
+  text-align: center;
+}
+.project-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 40px;
+  padding-top: 20px;
+  position: relative;
+}
+
+.relative-container {
+  position: relative;
+}
+.scroll-up-button {
+  background-color: var(--accent);
+  padding: 8px;
+  border: 0px solid;
+  border-radius: 100%;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  z-index: 999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.scroll-up-button svg {
+  height: 20px;
+  width: 20px;
+}
+
+/* Responsive design */
+@media (width <= 1024px) {
+  .hero-project {
+    display: none;
+  }
+}
+@media (width <= 700px) {
+  .scroll-up-button {
+    bottom: 10px;
+    right: 15px;
+  }
+  .scroll-up-button svg {
+    height: 16px;
+    width: 16px;
+  }
+}

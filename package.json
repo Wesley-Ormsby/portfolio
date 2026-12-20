@@ -1,0 +1,24 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Wesley Ormsby's Portfolio",
+  "keywords": [
+    "portfolio"
+  ],
+  "license": "ISC",
+  "author": "Wesley Ormsby",
+  "repository": {
+    "type": "git",
+    "url": "wesley-ormsby"
+  },
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "lint": "oxlint",
+    "format": "oxfmt ."
+  },
+  "devDependencies": {
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0"
+  }
+}

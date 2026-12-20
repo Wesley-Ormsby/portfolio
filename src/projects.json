@@ -1,0 +1,65 @@
+[
+  {
+    "key": "tome",
+    "name": "Tome",
+    "description": "A simple, offline book tracker for the terminal.",
+    "url": "https://github.com/Wesley-Ormsby/tome",
+    "tags": ["Python", "Textual"]
+  },
+  {
+    "key": "rule-lang",
+    "name": "RuleLang",
+    "description": "An esoteric matching language with bizarre control flow.",
+    "url": "https://github.com/Wesley-Ormsby/rule-lang-programming-language",
+    "tags": ["TypeScript"]
+  },
+  {
+    "key": "Wizard-Wizard",
+    "name": "Wizard Wizard",
+    "description": "A bid calculator for the trick-taking game WIZARD. Run a million simulated rounds with your hand to determine your best bid!",
+    "url": "https://wizard-wizard.vercel.app/",
+    "tags": ["React", "TypeScript"]
+  },
+  {
+    "key": "spirit-haven",
+    "name": "SpiritHaven",
+    "description": "A Spirit Island article builder: strategy guides, game reports, news, and more!",
+    "url": "https://spirit-haven-nu.vercel.app/",
+    "tags": ["Vue", "TypeScript", "Supabase", "Auth"]
+  },
+  {
+    "key": "rove",
+    "name": "Rove Game",
+    "description": "A solo puzzle game where you reconfigure your robot's modules to solve challenges and survive on an alien planet!",
+    "url": "https://rove-game.vercel.app/#/game",
+    "tags": ["Vue", "TypeScript"]
+  },
+  {
+    "key": "moxify",
+    "name": "Moxify",
+    "description": "Paper-to-Moxfield deck uploader",
+    "url": "https://wesley-ormsby.github.io/Moxify/",
+    "tags": ["Vue"]
+  },
+  {
+    "key": "rule-programming-language",
+    "name": "Rule Programming Language",
+    "description": "Rule is a declarative language taking inspiration from pattern matching and logical programming paradigms. It's also the first iteration of my RuleLang project.",
+    "url": "https://github.com/Wesley-Ormsby/rule-lang",
+    "tags": ["JavaScript"]
+  },
+  {
+    "key": "marl",
+    "name": "Marl",
+    "description": "Marl is a statement-based stack-oriented single-thread procedural language, combining the power of stacks with statments for a unique (and wonky) coding experience.",
+    "url": "https://wesley-ormsby.github.io/Marl/",
+    "tags": ["JavaScript"]
+  },
+  {
+    "key": "mtg-augur",
+    "name": "MTG Augur",
+    "description": "A Scryfall powered clipboard for Magic.",
+    "url": "https://wesley-ormsby.github.io/MTG-Augur/",
+    "tags": ["HTML", "JavaScript", "CSS"]
+  }
+]
