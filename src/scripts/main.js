@@ -38,7 +38,7 @@ function createProjectCard(project) {
   return createElement(
     "a",
     { href: url, target: "_blank", classList: "project-card" },
-    createElement("img", { src: `/public/projectImages/${[project.key]}.png` }),
+    createElement("img", { src: `public/projectImages/${[project.key]}.png` }),
     createElement(
       "div",
       { classList: "card-content" },
